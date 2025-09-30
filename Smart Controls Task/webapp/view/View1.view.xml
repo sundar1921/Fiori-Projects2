@@ -1,0 +1,103 @@
+<mvc:View xmlns:smartfield="sap.ui.comp.smartfield" xmlns:mdc="sap.ui.mdc" xmlns:smartform="sap.ui.comp.smartform" controllerName="nttdata.zsmartcontrols.controller.View1"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m"
+    xmlns:table="sap.ui.table"
+    xmlns:core="sap.ui.core"
+  >
+    <Page id="_IDGenPage" title="Smart Form">
+     <content>
+      <VBox id="VB1" class="sapUiSmallMargin" >
+       <smartform:SmartForm
+          id="ProductionForm"
+          editable="true"
+          useHorizontalLayout="false" >
+
+            <smartform:Group id="SFG1" label="Product Info">
+             <smartform:GroupElement id="SFGE1">
+              <smartfield:SmartField id="SF1" value="{ProductID}" ></smartfield:SmartField>
+             </smartform:GroupElement>
+            </smartform:Group>
+            <smartform:Group id="SFG2" label="Product Info">
+             <smartform:GroupElement id="SFGE2">
+              <smartfield:SmartField id="SF2" value="{ProductName}" ></smartfield:SmartField>
+             </smartform:GroupElement>
+            </smartform:Group>
+            <smartform:Group id="SFG3" label="Product Info">
+             <smartform:GroupElement id="SFGE3">
+              <smartfield:SmartField id="SF3" value="{UnitPrice}" ></smartfield:SmartField>
+             </smartform:GroupElement>
+            </smartform:Group>                        
+
+       </smartform:SmartForm>
+
+       <Button id="b1" text="Save" press="onSave" class="sapUiSmallMargionTop" type="Emphasized"></Button>
+      </VBox>
+     </content>
+    </Page>
+
+
+
+
+     <!-- <Page id="_IDGenPage" title="SmartForm Example">
+    <content>
+      <VBox id="_IDGenVBox1" class="sapUiSmallMargin">
+
+
+        <smartform:SmartForm
+          editable="true"
+          id="productForm"
+          entityType="Product"
+          useHorizontalLayout="false">
+
+          <smartform:Group id="_IDGenGroup" label="Product Details">
+            <smartform:GroupElement id="_IDGenGroupElement">
+              <smartfield:SmartField id="_IDGenSmartField" value="{ProductID}" />
+            </smartform:GroupElement>
+
+            <smartform:GroupElement id="_IDGenGroupElement1">
+              <smartfield:SmartField id="_IDGenSmartField1" value="{ProductName}" />
+            </smartform:GroupElement>
+
+            <smartform:GroupElement id="_IDGenGroupElement2">
+              <smartfield:SmartField id="_IDGenSmartField2" value="{UnitPrice}" />
+            </smartform:GroupElement>
+          </smartform:Group>
+
+        </smartform:SmartForm>
+
+        <Button id="_IDGenButton" text="Save" press="onSave" type="Emphasized" class="sapUiSmallMarginTop" />
+
+      </VBox>
+    </content>
+  </Page> -->
+
+
+
+    <!-- <Page id="page" title="{i18n>title}">
+
+    <content>
+      <VBox id="_IDGenVBox">
+ 
+        <smartfilterbar:SmartFilterBar
+            id="SmartFilterBar"
+            entitySet="Products"
+            useToolbar="true"
+            showClearButton="true"
+            showGoOnFB="true" />
+
+        <smarttable:SmartTable
+            id="SmartTable"
+            entitySet="Products"
+            tableType="ResponsiveTable"
+            useExportToExcel="true"
+            useVariantManagement="true"
+            useTablePersonalisation="true"
+            header="Product List"
+            smartFilterId="SmartFilterBar"
+            enableAutoBinding="true"
+            initiallyVisibleFields="ProductID,ProductName,QuantityPerUnit,UnitPrice" />
+      </VBox>
+    </content>
+
+    </Page> -->
+</mvc:View>

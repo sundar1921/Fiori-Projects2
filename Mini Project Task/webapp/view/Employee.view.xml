@@ -1,0 +1,45 @@
+<mvc:View
+  controllerName="nttdata.zminiproject.controller.Employee"
+  xmlns:mvc="sap.ui.core.mvc"
+  xmlns="sap.m"
+  xmlns:layout="sap.ui.layout.form">
+
+  <Page id="_IDGenPage1" title="{i18n>employeeTitle}">
+    <content>
+      <layout:SimpleForm id="_IDGenSimpleForm"
+        editable="true"
+        layout="ResponsiveGridLayout"
+        labelSpanL="3"
+        labelSpanM="3"
+        emptySpanL="1"
+        columnsL="2"
+        class="sapUiSmallMargin"
+        width="80%">
+
+        <Label id="_IDGenLabel" text="{i18n>colId}" />
+        <Input id="_IDGenInput6" placeholder="{i18n>phId}" />
+
+        <Label id="_IDGenLabel1" text="{i18n>colName}" />
+        <Input id="_IDGenInput7" placeholder="{i18n>phName}" />
+
+        <Label id="_IDGenLabel2" text="{i18n>colDepartment}" />
+        <Input id="_IDGenInput8" placeholder="{i18n>phDepartment}" />
+
+        <Label id="_IDGenLabel3" text="{i18n>colRole}" />
+        <Input id="_IDGenInput9" placeholder="{i18n>phRole}" />
+
+        <Label id="_IDGenLabel4" text="{i18n>colLocation}" />
+        <Input id="_IDGenInput10" placeholder="{i18n>phLocation}" />
+
+        <layout:content>
+          <Toolbar id="_IDGenToolbar">
+            <ToolbarSpacer id="_IDGenToolbarSpacer" />
+            <Button id="_IDGenButton" text="{i18n>btnSubmit}" press="onSubmit" type="Emphasized" />
+            <Button id="_IDGenButton1" text="{i18n>btnCancel}" press="onCancel" type="Reject" />
+          </Toolbar>
+        </layout:content>
+
+      </layout:SimpleForm>
+    </content>
+  </Page>
+</mvc:View>

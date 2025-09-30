@@ -1,0 +1,22 @@
+<mvc:View
+  xmlns:mvc="sap.ui.core.mvc"
+  xmlns="sap.m"
+  xmlns:layout="sap.ui.layout.form"
+  controllerName="nttdata.zmasterdetailpage2.controller.Form">
+
+  <VBox id="_IDGenVBox2" class="sapUiSmallMargin">
+    <Text id="_IDGenText8" text="{i18n>formTitle}" class="sapUiSmallMarginBottom" />
+    
+    <layout:SimpleForm id="_IDGenSimpleForm" editable="false">
+      <Label id="_IDGenLabel" text="Product ID" />
+      <Text id="_IDGenText9" text="{ProductID}" />
+      <Label id="_IDGenLabel1" text="Unit Price" />
+      <Text id="_IDGenText10" text="{UnitPrice}" />
+      <Label id="_IDGenLabel2" text="Quantity" />
+      <Text id="_IDGenText11" text="{Quantity}" />
+      <Label id="_IDGenLabel3" text="Discount" />
+      <Text id="_IDGenText12" text="{Discount}" />
+    </layout:SimpleForm>
+  </VBox>
+
+</mvc:View>

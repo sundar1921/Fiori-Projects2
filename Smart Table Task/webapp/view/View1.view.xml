@@ -1,0 +1,131 @@
+<mvc:View xmlns:core="sap.ui.core" 
+          xmlns:table="sap.ui.table" 
+          xmlns:smartfilterbar="sap.ui.comp.smartfilterbar" 
+          xmlns:filterbar="sap.ui.comp.filterbar" 
+          xmlns:smarttable="sap.ui.comp.smarttable" 
+          controllerName="nttdata.zsmarttable.controller.View1"
+          xmlns:mvc="sap.ui.core.mvc"
+          xmlns="sap.m"
+          >
+            
+    <Page id="page" title="{i18n>title}">
+    <content>
+      <VBox id="_IDGenVBox" fitContainer="true">
+      <smartfilterbar:SmartFilterBar id="DForderCheck" entitySet="Order_Details"
+                                     enableBasicSearch="false" >
+        <smartfilterbar:controlConfiguration>
+        <smartfilterbar:ControlConfiguration id="OrderID" key="OrderID" visibleInAdvancedArea="true" ></smartfilterbar:ControlConfiguration>
+        </smartfilterbar:controlConfiguration>
+
+        <smartfilterbar:layoutData>
+          <FlexItemData id="_IDGenFlexItemData1" shrinkFactor="0"></FlexItemData>
+        </smartfilterbar:layoutData>
+
+      </smartfilterbar:SmartFilterBar>
+
+
+        <smarttable:SmartTable id="LineItemsSmartTable" entitySet="Order_Details" initiallyVisibleFields="OrderID,ProductID,UnitPrice,Quantity"
+                               tableType="Table" beforeRebindTable="basedonord" beforeExport="onBeforeExport"
+                               useTablePersonalisation="true" header="Line Items" showRowCount="true" 
+                               enableAutoBinding="true" class="sapUiResponsiveContentPadding"
+                               enableAutoColumnWidth="true" editTogglable="true" >
+
+
+  <table:Table id="_IDGenTable" >
+    <table:columns>
+
+     <table:Column id="colQtyStatus" width="9rem" hAlign="Center" >
+       <table:customData>
+         <core:CustomData key="p13nData"
+                     value='\{"columnKey":"QtyStatus","columnIndex":"5","filterProperty":"Quantity"}' />
+         </table:customData>
+       <Text id="_IDGenText5" text="Qty Status" />
+
+       <table:template>
+        <!-- <ObjectStatus id="_IDGenObjectStatus" text="{path: 'Quantity', formatter: '.formatter.QtyStatus'}" /> -->
+        <ObjectStatus id="_IDGenObjectStatus" icon="{path: 'Quantity', formatter: '.formatter.QtyStatusIcon'}" />
+       </table:template>
+      </table:Column>
+
+        <table:Column id="colQtyStatusColored" width="9rem" hAlign="Center" >
+            <table:customData>
+              <core:CustomData key="p13nData"
+               value='\{"columnKey":"QtyStatusColored","columnIndex":"6","filterProperty":"Quantity"}' />
+            </table:customData>
+              <Text id="_IDGenTextColored" text="Qty Status Colored" />
+                <table:template>
+                    <ObjectStatus id="_IDGenObjectStatusColored"
+                      icon="{path: 'Quantity', formatter: '.formatter.QtyStatusIcon'}"
+                      state="{path: 'Quantity', formatter: '.formatter.QtyStatusState'}"
+                      text="{path: 'Quantity', formatter: '.formatter.QtyStatusText'}" />
+                </table:template>
+          </table:Column>
+
+
+       </table:columns>
+          
+     </table:Table>
+
+          <smarttable:layoutData>
+            <FlexItemData id="_IDGenFlexItemData" 
+                          growFactor="1"
+                          baseSize="0%" ></FlexItemData>
+          </smarttable:layoutData>
+        
+        </smarttable:SmartTable>
+      </VBox>
+
+
+
+
+
+
+
+     <!-- <VBox id="V1" fitContainer="true">
+     
+     <smartfilterbar:SmartFilterBar id="SFB1"
+                                    entitySet="Orders"
+                                    enableBasicSearch="true">
+     <smartfilterbar:controlConfiguration>
+        <smartfilterbar:ControlConfiguration id="_IDGenControlConfiguration" 
+                                            key="OrderID"
+                                            visibleInAdvancedArea="true">
+         <smartfilterbar:defaultFilterValues>
+          <smartfilterbar:SelectOption id="_IDGenSelectOption" 
+                                    low="10000" operator="BT" high="30000" >
+           
+          </smartfilterbar:SelectOption>
+         </smartfilterbar:defaultFilterValues>
+        </smartfilterbar:ControlConfiguration>
+
+        <smartfilterbar:ControlConfiguration id="_IDGenControlConfiguration2" 
+                                            key="OrderDate"
+                                            visibleInAdvancedArea="true"
+                                            conditionType="{module:'sap.ui.comp.config.condition.DateRangeType'}" >
+                                            </smartfilterbar:ControlConfiguration>
+
+                <smartfilterbar:ControlConfiguration id="_IDGenControlConfiguration3" 
+                                            key="ShipName"
+                                            visibleInAdvancedArea="true">
+                                            </smartfilterbar:ControlConfiguration>
+     </smartfilterbar:controlConfiguration>
+
+  
+    </smartfilterbar:SmartFilterBar>
+     
+      <smarttable:SmartTable id="ST" 
+                            entitySet="Orders"
+                            initiallyVisibleFields="OrderID,ShipCity,ShipAddress" 
+                            enableAutoBinding="true"
+                            enableAutoColumnWidth="true"
+                            header="Product Details"
+                            showRowCount="true"
+                            tableType="Table"
+                            useExportToExcel="false"
+                            persistencyKey="Name"
+                            smartFilterId="SFB1">
+      </smarttable:SmartTable>
+     </VBox> -->
+    </content>
+    </Page>
+</mvc:View>

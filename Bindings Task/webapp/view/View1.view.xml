@@ -1,0 +1,51 @@
+<mvc:View controllerName="nttdata.zbindings.controller.View1"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m"
+    >
+    <Page id="page" title="Binding Demo">
+
+    <VBox id="_IDGenVBox" class="sapUiSmallMargin" >
+
+     <Text id="t1" text="Name:"></Text>
+     <Text id="t2" text="{/employee/name}"></Text>      <!-- Property Binding -->
+     <Text id="t99" text="Age:"></Text>
+     <Text id="t76" text="{/employee/age}"></Text>     
+
+
+     <Text id="t3" text="{= ${/employee/salary} > 10000 ? 'High Earner' : 'Low Earner' }" ></Text> <!-- Expression Binding -->
+
+
+    <Text id="t9"
+     text="{= ${/employee/name} + ' (' + ${/employee/age} + ' yrs)' }" />  <!-- Composite Binding -->
+
+     <Text id="8888"
+        text="{= ${/employee/name} + ' (' + ${/employee/age} + ' yrs)' }"></Text>
+
+ 
+
+
+      <Panel id="panel1" headerText="Employee Details" binding="{/employee}" >
+       <content>
+        <VBox id="_IDGenVBox1" class="sapUiSmallMargin">
+        <Text id="t5" text="{name}"></Text>
+        <Text id="t6" text="{age}"></Text>    <!-- Element Binding -->
+        <Text id="t7" text="{salary}"></Text>
+        </VBox>
+       </content>
+      </Panel>
+
+
+      <List id="list1" headerText="Employee List" items="{/employees}" > <!-- Aggregation Binding -->
+       <items>
+        <StandardListItem id="stanli1" title="{name}" description="{role}"></StandardListItem>
+       </items>
+      </List>
+
+
+
+
+
+
+    </VBox>
+    </Page>
+</mvc:View>

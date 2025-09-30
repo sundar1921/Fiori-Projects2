@@ -1,0 +1,126 @@
+{
+  "_version": "1.65.0",
+  "sap.app": {
+    "id": "nttdata.znavigation",
+    "type": "application",
+    "i18n": "i18n/i18n.properties",
+    "applicationVersion": {
+      "version": "0.0.1"
+    },
+    "title": "{{appTitle}}",
+    "description": "{{appDescription}}",
+    "resources": "resources.json",
+    "sourceTemplate": {
+      "id": "@sap/generator-fiori:basic",
+      "version": "1.18.3",
+      "toolsId": "0ad38117-8dbd-4ff8-a2e1-b8f66bfde021"
+    },
+    "dataSources": {
+      "mainService": {
+        "uri": "/V2/Northwind/Northwind.svc/",
+        "type": "OData",
+        "settings": {
+          "annotations": [],
+          "localUri": "localService/mainService/metadata.xml",
+          "odataVersion": "2.0"
+        }
+      }
+    }
+  },
+  "sap.ui": {
+    "technology": "UI5",
+    "icons": {
+      "icon": "",
+      "favIcon": "",
+      "phone": "",
+      "phone@2": "",
+      "tablet": "",
+      "tablet@2": ""
+    },
+    "deviceTypes": {
+      "desktop": true,
+      "tablet": true,
+      "phone": true
+    }
+  },
+  "sap.ui5": {
+    "flexEnabled": true,
+    "dependencies": {
+      "minUI5Version": "1.138.0",
+      "libs": {
+        "sap.m": {},
+        "sap.ui.core": {}
+      }
+    },
+    "contentDensities": {
+      "compact": true,
+      "cozy": true
+    },
+    "models": {
+      "i18n": {
+        "type": "sap.ui.model.resource.ResourceModel",
+        "settings": {
+          "bundleName": "nttdata.znavigation.i18n.i18n"
+        }
+      },
+      "": {
+        "dataSource": "mainService",
+        "preload": true,
+        "settings": {}
+      }
+    },
+    "resources": {
+      "css": [
+        {
+          "uri": "css/style.css"
+        }
+      ]
+    },
+    "routing": {  
+      "config": {
+        "routerClass": "sap.m.routing.Router",
+        "controlAggregation": "pages",
+        "controlId": "app",
+        "transition": "slide",
+        "type": "View",
+        "viewType": "XML",
+        "path": "nttdata.znavigation.view",
+        "async": true,
+        "viewPath": "nttdata.znavigation.view"
+      },
+      "routes": [
+           {
+            "name": "FirstPage",
+            "pattern": "",
+            "target": ["TargetFirstPage"] 
+           },
+           {
+            "name": "SecondPage",
+            "pattern": "SecondPage/{slogan}",
+            "target": ["TargetSecondPage"] 
+           }],
+
+      "targets": {
+
+        "TargetFirstPage": {
+          "id": "FirstPage",
+          "name": "FirstPage",
+          "viewType": "XML",
+          "viewPath": "nttdata.znavigation.view"
+        },
+        "TargetSecondPage": {
+          "id": "SecondPage",
+          "name": "SecondPage",
+          "viewType": "XML",
+          "viewPath": "nttdata.znavigation.view"
+        }
+      }
+    },
+    "rootView": {
+      "viewName": "nttdata.znavigation.view.App",
+      "type": "XML",
+      "id": "App",
+      "async": true
+    }
+  }
+}

@@ -1,0 +1,39 @@
+{
+    "employees": [
+        {
+            "id": "10143318",
+            "name": "Sundar",
+            "department": "Dev",
+            "role": "Trainee",
+            "location": "Adilabad"
+        },
+        {
+            "id": "10143319",
+            "name": "Venkat",
+            "department": "DMC",
+            "role": "AC",
+            "location": "Hyderabad"
+        },
+        {
+            "id": "10143314",
+            "name": "Chandu",
+            "department": "Dev",
+            "role": "Manager",
+            "location": "Bangalore"
+        },
+        {
+            "id": "10143320",
+            "name": "Vamsi",
+            "department": "HR",
+            "role": "HRBP",
+            "location": "Mumbai"
+        },
+        {
+            "id": "10143321",
+            "name": "Sai",
+            "department": "Basis",
+            "role": "AC",
+            "location": "Delhi"
+        }
+    ]
+}

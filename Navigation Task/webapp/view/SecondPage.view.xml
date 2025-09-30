@@ -1,0 +1,9 @@
+<mvc:View controllerName="nttdata.znavigation.controller.SecondPage"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m">
+    <Page id="page2" title="{i18n>title}">
+     <content>
+      <Text id="Text1" text="Welcome To Second Page"></Text>
+     </content>
+    </Page>
+</mvc:View>

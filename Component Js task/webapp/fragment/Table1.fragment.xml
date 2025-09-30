@@ -1,0 +1,20 @@
+<core:FragmentDefinition xmlns="sap.m" xmlns:core="sap.ui.core">
+    <Table id="_IDGenTable1" items="{/items}">
+        <columns>
+            <Column id="_IDGenColumn">
+                <Text id="_IDGenText" text="{i18n>name}"/>
+            </Column>
+            <Column id="_IDGenColumn1">
+                <Text id="_IDGenText1" text="{i18n>quantity}"/>
+            </Column>
+        </columns>
+        <items>
+            <ColumnListItem id="_IDGenColumnListItem">
+                <cells>
+                    <Text id="_IDGenText2" text="{name}"/>
+                    <Text id="_IDGenText3" text="{quantity}"/>
+                </cells>
+            </ColumnListItem>
+        </items>
+    </Table>
+</core:FragmentDefinition>

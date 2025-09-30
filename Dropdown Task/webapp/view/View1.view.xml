@@ -1,0 +1,30 @@
+<mvc:View
+  controllerName="nttdata.zdropdown.controller.View1"
+  xmlns:mvc="sap.ui.core.mvc"
+  xmlns="sap.m"
+  xmlns:core="sap.ui.core">
+
+  <VBox id="_IDGenVBox"
+    width="100%"
+    height="100%"
+    justifyContent="Start"     
+    alignItems="Center"       
+    class="sapUiContentPadding">
+
+    <VBox id="_IDGenVBox2" alignItems="Center" class="sapUiMediumMarginTop sapUiSmallMarginBottom">
+      <Label id="_IDGenLabel" text="{i18n>selectLabelType}" class="sapUiSmallMarginBottom" />
+      <Select id="_IDGenSelect"
+        selectedKey="{/selectedHero}"
+        change="onHeroChange"
+        width="200px">
+        <core:Item id="_IDGenItem" key="none" text="{i18n>selectOption}" />
+        <core:Item id="_IDGenItem1" key="pawan" text="{i18n>pawan}" />
+        <core:Item id="_IDGenItem2" key="rajini" text="{i18n>rajini}" />
+        <core:Item id="_IDGenItem3" key="nani" text="{i18n>nani}" />
+        <core:Item id="_IDGenItem4" key="prabhas" text="{i18n>prabhas}" />
+      </Select>
+    </VBox>
+
+    <VBox id="formContainer" width="300px" class="sapUiSmallMarginTop" />
+  </VBox>
+</mvc:View>

@@ -1,0 +1,11 @@
+<mvc:View controllerName="nttdata.zcomponentjstask.controller.View1"
+          xmlns:mvc="sap.ui.core.mvc"
+          xmlns="sap.m"
+          xmlns:core="sap.ui.core">
+    <Page id="page1" title="{i18n>view1.title}">
+        <content>
+            <core:Fragment fragmentName="nttdata.zcomponentjstask.fragment.Table1" type="XML" />
+            <Button id="_IDGenButton" text="{i18n>goto.view2}" press="onNavigate"/>
+        </content>
+    </Page>
+</mvc:View>

@@ -1,0 +1,39 @@
+
+<core:FragmentDefinition 
+    xmlns="sap.m" 
+    xmlns:core="sap.ui.core" 
+    xmlns:layout="sap.ui.layout.form">
+    
+    <VBox id="_IDGenVBox">
+        <!-- Back Button -->
+        <Button id="_IDGenButton" 
+            text="{i18n>backToOrderTable}" 
+            icon="sap-icon://nav-back" 
+            press=".onBackToOrders" 
+            type="Back"
+        />
+
+        <layout:SimpleForm
+            id="productForm"
+            editable="false"
+            layout="ResponsiveGridLayout"
+            title="{i18n>productDetailsTitle}">
+
+            <Label id="_IDGenLabel1" text="{i18n>productID}" />
+            <Text id="_IDGenText1" text="{ProductID}" />
+
+            <Label id="_IDGenLabel2" text="{i18n>productName}" />
+            <Text id="_IDGenText2" text="{ProductName}" />
+
+            <Label id="_IDGenLabel3" text="{i18n>unitPrice}" />
+            <Text id="_IDGenText3" text="{UnitPrice}" />
+
+            <Label id="_IDGenLabel4" text="{i18n>quantityPerUnit}" />
+            <Text id="_IDGenText4" text="{QuantityPerUnit}" />
+
+            <Label id="_IDGenLabel5" text="{i18n>unitsInStock}" />
+            <Text id="_IDGenText9" text="{UnitsInStock}" />
+        </layout:SimpleForm>
+    </VBox>
+</core:FragmentDefinition>
+

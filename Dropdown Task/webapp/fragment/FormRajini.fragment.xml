@@ -1,0 +1,28 @@
+<core:FragmentDefinition
+  xmlns="sap.m"
+  xmlns:core="sap.ui.core"
+  xmlns:layout="sap.ui.layout.form">
+
+  <layout:SimpleForm id="_IDGenSimpleForm1"
+    editable="true"
+    layout="ResponsiveGridLayout"
+    class="sapUiSmallMargin sapUiSizeCompact"
+    width="100%">
+
+    <Label id="_IDGenLabel5" text="{i18n>movieName}" />
+    <Input id="_IDGenInput4" value="{/selectedMovie/movieName}" showValueHelp="true" valueHelpRequest="onValueHelpRequest" />
+
+    <Label id="_IDGenLabel6" text="{i18n>director}" />
+    <Input id="_IDGenInput5" value="{/selectedMovie/director}" />
+
+    <Label id="_IDGenLabel7" text="{i18n>year}" />
+    <Input id="_IDGenInput6" value="{/selectedMovie/year}" />
+
+    <Label id="_IDGenLabel8" text="{i18n>verdict}" />
+    <Input id="_IDGenInput7" value="{/selectedMovie/verdict}" />
+
+    <Button id="_IDGenButton4" text="{i18n>print}" press="onPrint" type="Emphasized" />
+
+
+  </layout:SimpleForm>
+</core:FragmentDefinition>

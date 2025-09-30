@@ -1,0 +1,14 @@
+<core:FragmentDefinition xmlns="sap.m" xmlns:core="sap.ui.core">
+  <Dialog id="_IDGenDialog1" title="More Info">
+    <content>
+      <VBox id="_IDGenVBox">
+        <Text id="_IDGenText17" text="{ProductName}" />
+        <Text id="_IDGenText18" text="{QuantityPerUnit}" />
+        <Text id="_IDGenText19" text="Category: {Category/CategoryName}" />
+      </VBox>
+    </content>
+    <beginButton>
+      <Button id="_IDGenButton" text="Close" press=".onCloseDialog" />
+    </beginButton>
+  </Dialog>
+</core:FragmentDefinition>

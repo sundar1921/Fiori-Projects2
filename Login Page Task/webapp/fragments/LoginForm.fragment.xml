@@ -1,0 +1,21 @@
+<core:FragmentDefinition xmlns="sap.m" xmlns:core="sap.ui.core">
+
+  <VBox id="_IDGenVBox1" class="sapUiSmallMargin" alignItems="Center">
+    <Panel id="_IDGenPanel" headerText="Login" width="400px" class="sapUiResponsiveMargin" >
+      <VBox id="_IDGenVBox" class="sapUiSmallMargin">
+        <Label id="_IDGenLabel" text="{i18n>username}"/>
+        <Input id="usernameInput" placeholder="{i18n>enterUsername}"/>
+        <Label id="_IDGenLabel1" text="{i18n>password}"/>
+        <Input id="passwordInput" type="Password" placeholder="{i18n>enterPassword}"/>
+        <CheckBox id="_IDGenCheckBox" text="{i18n>rememberMe}"/>
+        
+      <HBox id="_IDGenHBox" justifyContent="SpaceBetween" class="sapUiSmallMarginTop">
+        <Button id="_IDGenButton" text="{i18n>login}" press="onLoginPress" type="Accept"/>
+        <Button id="_IDGenButton1" text="{i18n>register}" press="onRegisterPress" type="Reject"/>
+      </HBox>
+
+     </VBox>
+    </Panel>
+  </VBox>
+  
+</core:FragmentDefinition>

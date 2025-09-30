@@ -1,0 +1,13 @@
+<mvc:View xmlns:mvc="sap.ui.core.mvc" 
+          xmlns="sap.m"
+          controllerName="nttdata.zmasterdetailpage2.controller.Master">
+  <List id="orderList"
+        items="{
+          path: '/Orders',
+          sorter: { path: 'OrderID', descending: false }
+        }"
+        mode="SingleSelectMaster"
+        selectionChange=".onSelectionChange">
+    <StandardListItem id="_IDGenStandardListItem" title="{OrderID}" description="{CustomerID}" />
+  </List>
+</mvc:View>

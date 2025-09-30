@@ -1,0 +1,51 @@
+<core:FragmentDefinition xmlns="sap.m"
+                         xmlns:core="sap.ui.core"
+                         xmlns:table="sap.ui.table">
+
+  <table:Table
+    id="employeeTable"
+    rows="{/employees}"
+    visibleRowCount="5"
+    selectionMode="{formatter>tableMode}"
+    selectionBehavior="Row"
+    editable="{/editMode}"
+    width="100%"
+    rowHeight="48">
+
+    <table:columns>
+
+      <table:Column id="_IDGenColumn1" label="{i18n>colId}">
+        <table:template>
+          <Text id="_IDGenText" text="{id}" />
+        </table:template>
+      </table:Column>
+
+      <table:Column id="_IDGenColumn2" label="{i18n>colName}">
+        <table:template>
+          <Input id="_IDGenInput" value="{name}" editable="{/editMode}" />
+        </table:template>
+      </table:Column>
+
+      <table:Column id="_IDGenColumn3" label="{i18n>colDepartment}">
+        <table:template>
+          <Input id="_IDGenInput1" value="{department}" editable="{/editMode}" />
+        </table:template>
+      </table:Column>
+
+      <table:Column id="_IDGenColumn4" label="{i18n>colRole}">
+        <table:template>
+          <Input id="_IDGenInput2" value="{role}" editable="{/editMode}" />
+        </table:template>
+      </table:Column>
+
+      <table:Column id="_IDGenColumn5" label="{i18n>colLocation}">
+        <table:template>
+          <Input id="_IDGenInput3" value="{location}" editable="{/editMode}" />
+        </table:template>
+      </table:Column>
+
+    </table:columns>
+
+  </table:Table>
+
+</core:FragmentDefinition>

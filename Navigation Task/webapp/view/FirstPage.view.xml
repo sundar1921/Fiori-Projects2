@@ -1,0 +1,20 @@
+<mvc:View controllerName="nttdata.znavigation.controller.FirstPage"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m">
+    <Page id="page1" title="{i18n>title}">
+     <content>
+      <Text id="Text2" text="Welcome To First Page"></Text>
+     </content>
+
+        <footer>
+            <Bar id="bar1" design="Footer">
+                <contentRight>
+                    <Button id="b1" text="Next" press="handleNavigation"></Button>
+                </contentRight>
+            </Bar>
+        </footer>
+
+      
+
+    </Page>
+</mvc:View>

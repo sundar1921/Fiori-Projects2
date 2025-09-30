@@ -1,0 +1,30 @@
+<mvc:View controllerName="nttdata.zmasterdetailpage.controller.View1"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m">
+    
+    <Page id="page" title="{i18n>pageTitle}">
+        <content>
+            <SplitContainer id="SPCO" initialMaster="master" initialDetail="orderDetail">
+                <masterPages>
+                    <Page id="master" title="{i18n>orderMasterTitle}">
+                        <List id="OrderList" items="{/Orders}" itemPress="onListPress">
+                            <items>
+                                <StandardListItem id="_IDGenStandardListItem" title="{OrderID}" type="Navigation" />
+                            </items>
+                        </List>
+                    </Page>
+                </masterPages>
+
+                <detailPages>
+                    <Page id="orderDetail" title="{i18n>orderDetailTitle}" showNavButton="true" navButtonPress="onNavBack">
+                        <!-- OrderTable Fragment will be added here -->
+                    </Page>
+
+                    <Page id="productDetail" title="{i18n>productDetailTitle}" showNavButton="true" navButtonPress="onBackToOrders">
+                        <!-- ProductForm Fragment will be added here -->
+                    </Page>
+                </detailPages>
+            </SplitContainer>
+        </content>
+    </Page>
+</mvc:View>
